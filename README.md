@@ -492,4 +492,16 @@ MIT — Free to use, modify, and distribute.
 
 ---
 
+Hackathon Submission
+
+This project was developed as part of a hackathon organized by Katomaran.
+
+Website: https://katomaran.com
+
+Demo Video
+
+Watch the project demo here:
+
+https://youtu.be/JPaK7R3XLdk?si=g3XWHVC3VUNluudU
+
 *Built for Hackathon · © 2026 Yashiladevi · yashiladevi09@gmail.com*
